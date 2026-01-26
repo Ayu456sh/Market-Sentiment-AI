@@ -59,9 +59,6 @@ MarketSentimentAI also performs a very simple sentiment analysis over different 
 
 
 
-![Raw Stock File](Figures/batch_result0.png)
-![Raw Stock File](Figures/batch_result1.png)
-
 # Speed Layer
 
 Speed layer in MarketSentimentAI performs multiple operations. The tool of choice for speed layer is Spark Streaming. Codes are written in scala.
